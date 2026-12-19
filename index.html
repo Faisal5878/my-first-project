@@ -1,1 +1,56 @@
-<h1>Hello , this is my first project- Faisal</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Faisal - My First Website</title>
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+  body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex; align-items: center; justify-content: center;
+    padding: 20px;
+  }
+  .card {
+    background: white;
+    max-width: 500px; width: 100%;
+    padding: 40px 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+  }
+  .emoji { font-size: 60px; }
+  h1 { font-size: 32px; color: #333; margin: 15px 0 10px; }
+  h1 span { color: #667eea; }
+  p { color: #666; font-size: 16px; line-height: 1.6; }
+  .skills { display: flex; gap: 10px; justify-content: center; margin: 20px 0; flex-wrap: wrap; }
+  .skills span {
+    background: #f0efff; color: #667eea;
+    padding: 7px 14px; border-radius: 20px;
+    font-size: 13px; font-weight: bold;
+  }
+  .btn {
+    display: inline-block; margin-top: 10px;
+    background: #667eea; color: white;
+    padding: 12px 25px; border-radius: 30px;
+    text-decoration: none; font-weight: bold;
+  }
+  .btn:hover { background: #764ba2; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="emoji">👋</div>
+    <h1>Hi, I'm <span>Faisal</span></h1>
+    <p>Mera pehla website jo maine khud code karke GitHub pe upload kiya hai. Ab me Web Developer ban raha hun!</p>
+    <div class="skills">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>Git</span>
+      <span>GitHub</span>
+    </div>
+    <a class="btn" href="https://github.com/Faisal5878">My GitHub Profile</a>
+  </div>
+</body>
+</html>
